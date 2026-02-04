@@ -2,11 +2,16 @@ import sys
 import time
 import random
 
+class Foo:
+    def main():
+        pass
+
+
 def intro():
     GREEN = "\033[92m"
     RESET = "\033[0m"
     
-    lines = [
+     lines = [
         "> INITIALIZING SECURE UPLINK...",
         "> ACCESSING ENCRYPTED NODE [192.168.1.254]...",
         "> LOADING HASH TABLES...",
@@ -15,14 +20,14 @@ def intro():
         "----------------------------------------------"
     ]
     
-    for line in lines:
+     for line in lines:
         for char in line:
             sys.stdout.write(f"{GREEN}{char}{RESET}")
             sys.stdout.flush()
             time.sleep(0.03) # Efek mengetik cepat
         print()
         time.sleep(0.3)
-    print("\n")
+     print("\n")
 
 def bar():
     # ANSI Color Codes
@@ -30,7 +35,7 @@ def bar():
     BOLD = "\033[1m"
     RESET = "\033[0m"
 
-    intro()
+     intro()
     
 
     tasks = [
@@ -60,10 +65,10 @@ def bar():
  ╚══════╝╚═╝╚═╝  ╚═╝╚═╝         ╚═════╝ ╚═╝ ╚═════╝ ╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝
 {RESET}"""
 
-    print(f"{GREEN}{BOLD}=== SYSTEM RESONANSI INITIALIZATION ==={RESET}")
+     print(f"{GREEN}{BOLD}=== SYSTEM RESONANSI INITIALIZATION ==={RESET}")
     
     total_steps = 100 
-    for i in range(total_steps + 1):
+     for i in range(total_steps + 1):
         percent = i
         
         # Buat progress bar [████░░░░]
@@ -98,7 +103,7 @@ if __name__ == "__main__":
         
         bar()
         
-    except KeyboardInterrupt:
+     except KeyboardInterrupt:
         print("\n\n\033[91m[!] PROSES DIHENTIKAN OLEH USER.\033[0m")
     finally:
         # Mengembalikan kursor
