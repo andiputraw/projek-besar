@@ -6,6 +6,15 @@ class Foo:
     def main():
         pass
 
+class Bar:
+    def __init__(self):
+        pass
+
+
+   def main():
+        pass
+
+
 
 def intro():
     GREEN = "\033[92m"
